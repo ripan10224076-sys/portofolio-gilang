@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gilang Syahrir Ramadhan - CEO of GSR COMMUNITY | Crypto Trader & Community Builder">
+    <title>Gilang Syahrir Ramadhan - CEO GSR COMMUNITY</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --gold-primary: #D4AF37;
+            --gold-light: #F9E5A7;
+            --gold-dark: #AA8A2E;
+            --bg-white: #FFFFFF;
+            --bg-light: #F8F9FA;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-white);
+            color: #2D3436;
+            line-height: 1.6;
+        }
+        
+        /* Premium Glassmorphism White */
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(15px);
+            border-radius: 16px;
+            padding: 24px;
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+        
+        .glass:hover {
+            transform: translateY(-8px);
+            border-color: var(--gold-primary);
+            box-shadow: 0 20px 40px rgba(212, 175, 55, 0.15);
+        }
+        
+        /* Hero Section - Gold & White Gradient */
+        .hero {
+            background: radial-gradient(circle at top right, #FFFBF0, #FFFFFF);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            top: -100px;
+            right: -100px;
+            z-index: 0;
+        }
+        
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            animation: fadeInUp 1s ease;
+        }
+        
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .hero-title {
+            font-size: 4rem;
+            font-weight: 800;
+            background: linear-gradient(90deg, #AA8A2E, #D4AF37, #F9E5A7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.8rem;
+            color: #2D3436;
+            margin-bottom: 20px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .gold-tag {
+            background: linear-gradient(90deg, var(--gold-dark), var(--gold-primary));
+            color: white;
+            padding: 5px 20px;
+            border-radius: 50px;
+            font-size: 1rem;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        
+        /* Button Styles */
+        .btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background: linear-gradient(90deg, #AA8A2E, #D4AF37);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 700;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(170, 138, 46, 0.3);
+            margin: 10px;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(170, 138, 46, 0.5);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            border: 2px solid var(--gold-primary);
+            color: var(--gold-primary);
+            box-shadow: none;
+        }
+        
+        .btn-outline:hover {
+            background: var(--gold-primary);
+            color: white;
+        }
+        
+        /* Sections */
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #2D3436;
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gold-primary);
+            border-radius: 2px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            border: 1px solid #F1F2F6;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            border-color: var(--gold-primary);
+            transform: translateY(-5px);
+        }
+
+        .skill-tag {
+            background: #FFFBF0;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            color: var(--gold-dark);
+            padding: 8px 18px;
+            border-radius: 50px;
+            margin: 5px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #1A1A1A;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .social-link {
+            color: var(--gold-primary);
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: 0.3s;
+        }
+
+        .social-link:hover {
+            color: white;
+            transform: scale(1.2);
+        }
+
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2.5rem; }
+            .hero-subtitle { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-gold-dark to-gold-primary" style="background-image: linear-gradient(90deg, #AA8A2E, #D4AF37);">
+                GSR
+            </div>
+            <div class="hidden md:flex gap-8 font-semibold text-gray-600">
+                <a href="#about" class="hover:text-amber-600 transition">About</a>
+                <a href="#expertise" class="hover:text-amber-600 transition">Expertise</a>
+                <a href="#experience" class="hover:text-amber-600 transition">Experience</a>
+                <a href="#contact" class="hover:text-amber-600 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content px-4">
+            <div class="gold-tag font-bold">OFFICIAL PORTFOLIO</div>
+            <h1 class="hero-title">Gilang Syahrir Ramadhan</h1>
+            <p class="hero-subtitle">CEO of GSR COMMUNITY</p>
+            <p class="text-gray-500 max-w-2xl mx-auto mb-10 text-lg">
+                High-Performance Crypto Trader & Community Architect. Empowering over 10,000+ members through elite Web3 education and market mastery.
+            </p>
+            <div>
+                <a href="#contact" class="btn">Work With Me</a>
+                <a href="#about" class="btn btn-outline">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 max-w-5xl mx-auto">
+        <h2 class="section-title">The Visionary</h2>
+        <div class="glass flex flex-col md:flex-row gap-10 items-center">
+            <div class="text-left">
+                <p class="text-xl text-gray-700 mb-6 leading-relaxed">
+                    As the <strong>CEO of GSR COMMUNITY</strong>, I stand at the intersection of technical innovation and community growth. With a background in <strong>Informatics Engineering at STT CIPASUNG</strong>, I translate complex blockchain data into actionable insights for my 10,000+ members.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-gold-primary">
+                        <h4 class="font-bold text-gold-dark">10K+</h4>
+                        <p class="text-sm text-gray-500">Active Members</p>
+                    </div>
+                    <div class="p-4 bg-gray-50 rounded-xl border-l-4 border-gold-primary">
+                        <h4 class="font-bold text-gold-dark">Expert</h4>
+                        <p class="text-sm text-gray-500">Market Analyst</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expertise" class="py-24 bg-gray-50 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="section-title">Strategic Expertise</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="card">
+                    <i class="fas fa-chart-line text-3xl text-gold-primary mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Market Analysis</h3>
+                    <p class="text-gray-500 text-sm">Advanced technical & fundamental research for precision trading.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users text-3xl text-gold-primary mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">CEO Leadership</h3>
+                    <p class="text-gray-500 text-sm">Architecting and managing massive digital communities in Web3.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-graduation-cap text-3xl text-gold-primary mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">Education</h3>
+                    <p class="text-gray-500 text-sm">Curating high-value crypto education and content strategy.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-crown text-3xl text-gold-primary mb-4"></i>
+                    <h3 class="font-bold text-xl mb-2">KOL Engagement</h3>
+                    <p class="text-gray-500 text-sm">Official partner and influencer for major global exchanges.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 px-6 max-w-4xl mx-auto">
+        <h2 class="section-title">Professional Journey</h2>
+        <div class="space-y-8">
+            <div class="relative pl-8 border-l-2 border-gold-primary">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 bg-gold-primary rounded-full"></div>
+                <span class="text-gold-dark font-bold text-sm">2023 - PRESENT</span>
+                <h3 class="text-2xl font-bold">CEO & Founder</h3>
+                <p class="text-gray-600 font-semibold mb-2">GSR COMMUNITY</p>
+                <p class="text-gray-500">Leading the most dynamic crypto education hub with 10,000+ traders. Setting the standard for community-led market analysis.</p>
+            </div>
+            <div class="relative pl-8 border-l-2 border-gray-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 bg-gray-200 rounded-full"></div>
+                <span class="text-gray-400 font-bold text-sm">2023 - 2024</span>
+                <h3 class="text-2xl font-bold">Community Builder / KOL</h3>
+                <p class="text-gray-600 font-semibold mb-2">BING X & Bitunix</p>
+                <p class="text-gray-500">Strategic partnership to drive user adoption through education and professional trading signals.</p>
+            </div>
+            <div class="relative pl-8 border-l-2 border-gray-200">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 bg-gray-200 rounded-full"></div>
+                <span class="text-gray-400 font-bold text-sm">2022 - PRESENT</span>
+                <h3 class="text-2xl font-bold">Independent Crypto Trader</h3>
+                <p class="text-gray-500">Managing diverse portfolios in Spot and Futures with a focus on risk management.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white px-6 text-center">
+        <h2 class="section-title">Core Competencies</h2>
+        <div class="max-w-4xl mx-auto flex flex-wrap justify-center">
+            <span class="skill-tag">Technical Analysis</span>
+            <span class="skill-tag">CEO & Management</span>
+            <span class="skill-tag">Risk Management</span>
+            <span class="skill-tag">Blockchain Engineering</span>
+            <span class="skill-tag">Futures Mastery</span>
+            <span class="skill-tag">Community Architect</span>
+            <span class="skill-tag">Web3 Strategy</span>
+            <span class="skill-tag">Public Speaking</span>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto glass text-center border-2 border-gold-primary bg-white">
+            <h2 class="text-3xl font-extrabold mb-6">Let's Build the Future of Web3</h2>
+            <p class="text-gray-600 mb-10">Available for strategic partnerships, speaking engagements, and community consultations.</p>
+            <div class="flex justify-center mb-10">
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+            </div>
+            <a href="mailto:gilang@example.com" class="btn">Send Direct Inquiry</a>
+        </div>
+    </section>
+
+    <footer>
+        <p class="font-bold text-gold-primary mb-2">GILANG SYAHRIR RAMADHAN</p>
+        <p class="text-gray-500 text-sm">&copy; 2026 CEO of GSR COMMUNITY. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Simple Fade-in effect on scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.card, .glass, .relative').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
